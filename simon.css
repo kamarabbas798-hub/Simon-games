@@ -31,3 +31,68 @@ body{
 .userflash{
     background-color:black;
 }
+
+/* =========================
+   RESPONSIVE DESIGN
+   ========================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    .btn {
+        height: 160px;
+        width: 160px;
+        margin: 0.7rem;
+        border: 8px solid black;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 1.7rem;
+        margin-top: 25px;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+        padding: 0 10px;
+    }
+
+    .btn {
+        height: 130px;
+        width: 130px;
+        margin: 0.5rem;
+        border: 7px solid black;
+    }
+}
+
+
+/* Small Mobile */
+@media (max-width: 400px) {
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1rem;
+    }
+
+    .btn {
+        height: 100px;
+        width: 100px;
+        margin: 0.4rem;
+        border: 6px solid black;
+    }
+}
